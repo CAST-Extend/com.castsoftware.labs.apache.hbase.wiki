@@ -33,14 +33,21 @@ List of supported libraries and classes (partial support) for the last release :
 
 | Library name             | namespace or class               | promoted in AIP since V. |
 | -------------------------|:-------------------------------- |:------------------------ |
-| Apache HBAse             | methods of class org.apache.hadoop.hbase.client.Get | not yet |
-| Apache HBAse             | methods of class org.apache.hadoop.hbase.client.Put | not yet |
-| Apache HBAse             | methods of class org.apache.hadoop.hbase.client.Scan| not yet |
+| Apache HBAse             | methods of class org.apache.hadoop.hbase.client.Get    | not yet |
+| Apache HBAse             | methods of class org.apache.hadoop.hbase.client.Delete | not yet |
+| Apache HBAse             | methods of class org.apache.hadoop.hbase.client.Put    | not yet |
+| Apache HBAse             | methods of class org.apache.hadoop.hbase.client.Scan   | not yet |
 
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
 This extension is compatible with **all AIP versions from 8.3.15** and above, and will be also in future versions.
+
+| CAST AIP Release        | has previously worked          | in version of extension           |
+|:------------------------|:------------------------------:|:---------------------------------:|
+| 8.3.x, x>=15 | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 2.1.0 | 
+
+
 
 <a name="SupportedDBMS"></a>
 # Supported DBMS servers
